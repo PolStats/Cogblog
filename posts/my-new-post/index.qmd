@@ -1,0 +1,11 @@
+---
+title: "My new post"
+author: "Brad Lockerbie"
+date: "2025-11-27"
+categories: [thoughts]
+image: "delorian_dreams.jpg"
+---
+
+This is my new post. I deleted the old text here, and I wrote new text instead.
+
+I also deleted the "image.jpg file, and replaced it with a new image called delorian_dreams.jpg". This will be used as the image in the blog post.
